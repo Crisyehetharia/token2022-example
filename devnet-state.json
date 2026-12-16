@@ -1,0 +1,26 @@
+{
+  "cluster": "devnet",
+  "mint": "BrDDHqB4DhFS9XT88ZxwQQz9XW4c5FG9RDmauPbYoA59",
+  "payer": "33QAU3ZQ9EnvyKiPGBPHVx72TK9mwmWoZeJWYk11Gyt2",
+  "decimals": 6,
+  "feeBasisPoints": 100,
+  "maxFee": "1000000",
+  "transactions": {
+    "create": "TQusRuasydR5qjgmHu1ohZavNYTXEPxKyXriS7LDsHwDB7PtCFmdsgdwRGwEmEwUrRYyRbYkQdsMTbze5BwcVRA",
+    "mintTo": "3NaAo39pHVXt2T3aR1kbrd3itCVLeZY6YJnJzGyWeVxcahnJsK1DiaPZSkpG4j6aHRNioRaJ8j6um5XRFfFNxHjT",
+    "transfer": "3STThNdRuzp9wJQHEe9x8YxwnkxeWZgTScYETAAGLT1mvg3moXbumDUanMcxmCcSDBcogdsdtGEk2Ue4zX7TDSKm",
+    "harvest": "2BfqG8TsCE6t96bdLHcTwHSGuDf3EJrL3waHwkRLbeTsqD5dz3Z3Wrxx4h284K7oPLakgN3voLkQNRXdRH6YBuzg"
+  },
+  "demo": {
+    "mintedRaw": "1000000000",
+    "transferRaw": "100000000",
+    "feeWithheldRaw": "1000000",
+    "receiverBalanceRaw": "99000000",
+    "mintSupplyRaw": "1000000000",
+    "withheldOnMintRaw": "1000000",
+    "payerAta": "E2e1CRyPuYipCuLzG7Ryyzx55tiER9X8RTffD1t7cynY",
+    "receiverAta": "dNfbN2Fmp13X5xBEbgpKzA3iVB1kDVX4cRcDxW5UbQc"
+  },
+  "explorer": "https://explorer.solana.com/address/BrDDHqB4DhFS9XT88ZxwQQz9XW4c5FG9RDmauPbYoA59?cluster=devnet",
+  "createdAt": "2026-12-16T09:35:24.391Z"
+}

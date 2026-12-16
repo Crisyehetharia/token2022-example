@@ -1,0 +1,15 @@
+{
+  "name": "token2022-example",
+  "version": "0.1.0",
+  "description": "Token-2022 transfer-fee mint on Solana devnet, by alifuru",
+  "type": "module",
+  "scripts": {
+    "create": "node src/create-mint.js",
+    "inspect": "node src/inspect-mint.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@solana/spl-token": "^0.4.9",
+    "@solana/web3.js": "^1.98.0"
+  }
+}
